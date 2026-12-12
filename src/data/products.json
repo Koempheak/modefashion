@@ -1,0 +1,1758 @@
+[
+  {
+    "id": "mf-1001",
+    "name_en": "Sandwashed Silk Wrap Dress",
+    "name_km": "រ៉ូបសូត្ររុំខ្លួន",
+    "description_en": "Fluid sandwashed silk wrap dress with a softly defined waist and bias-cut skirt that moves with you.",
+    "description_km": "រ៉ូបសូត្រទន់ភ្លន់ រចនាបែបរុំខ្លួន ចង្កេះស្រាល និងសំពត់កាត់អង្កត់។",
+    "price": 129,
+    "sale_price": 89,
+    "category": "women",
+    "subcategory": "dresses",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1571945153237-4929e783af4a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Ivory",
+        "name_km": "ស",
+        "hex": "#EFE9DF"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Clay",
+        "name_km": "ដីឥដ្ឋ",
+        "hex": "#A9714F"
+      }
+    ],
+    "stock": 16,
+    "rating": 4.8,
+    "reviews": 42,
+    "is_new": true,
+    "is_best_seller": true,
+    "is_sale": true,
+    "created_at": "2026-11-28",
+    "material_en": "100% sandwashed silk",
+    "material_km": "សូត្រ 100%"
+  },
+  {
+    "id": "mf-1002",
+    "name_en": "Linen Column Dress",
+    "name_km": "រ៉ូបអំបោះត្រង់",
+    "description_en": "Clean column silhouette in breathable European linen with a hidden back zip and side pockets.",
+    "description_km": "រូបរាងត្រង់សាមញ្ញ ក្រណាត់អំបោះធម្មជាតិ ដកដង្ហើមបានល្អ និងមានហោប៉ៅចំហៀង។",
+    "price": 98,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Sand",
+        "name_km": "ខ្សាច់",
+        "hex": "#DCCFB9"
+      },
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      }
+    ],
+    "stock": 22,
+    "rating": 4.6,
+    "reviews": 18,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-26",
+    "material_en": "100% European linen",
+    "material_km": "អំបោះអឺរ៉ុប 100%"
+  },
+  {
+    "id": "mf-1003",
+    "name_en": "Pleated Satin Slip Dress",
+    "name_km": "រ៉ូបសាទីនចំណុច",
+    "description_en": "Bias-cut satin with fine knife pleats and adjustable straps — an evening piece that stays easy.",
+    "description_km": "សាទីនកាត់អង្កត់ មានផ្នត់ល្អិតៗ និងខ្សែស្មាកែបាន។",
+    "price": 145,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1571945153237-4929e783af4a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Bronze",
+        "name_km": "សំរិទ្ធ",
+        "hex": "#9C7C54"
+      },
+      {
+        "name_en": "Charcoal",
+        "name_km": "ធ្យូង",
+        "hex": "#3B3B38"
+      }
+    ],
+    "stock": 9,
+    "rating": 4.9,
+    "reviews": 51,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-09-14",
+    "material_en": "Recycled satin blend",
+    "material_km": "សាទីនកែច្នៃ"
+  },
+  {
+    "id": "mf-1004",
+    "name_en": "Cotton Poplin Shirt",
+    "name_km": "អាវក្រណាត់កប្បាស",
+    "description_en": "Crisp organic poplin cut slightly oversized, with a curved hem and mother-of-pearl buttons.",
+    "description_km": "កប្បាសសរីរាង្គរឹងស្អាត កាត់ធំបន្តិច ជាយកោង និងប៊ូតុងគុណភាព។",
+    "price": 62,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "tops",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Stone",
+        "name_km": "ថ្ម",
+        "hex": "#B9B3A7"
+      },
+      {
+        "name_en": "Navy",
+        "name_km": "ទឹកប៊ិក",
+        "hex": "#2B3446"
+      }
+    ],
+    "stock": 40,
+    "rating": 4.7,
+    "reviews": 96,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-08-02",
+    "material_en": "100% organic cotton",
+    "material_km": "កប្បាសសរីរាង្គ 100%"
+  },
+  {
+    "id": "mf-1005",
+    "name_en": "Oversized Wool Blazer",
+    "name_km": "អាវក្រៅរោមចៀមកាត់ធំ",
+    "description_en": "Softly structured single-breasted blazer in wool blend with dropped shoulders and a longline body.",
+    "description_km": "អាវក្រៅរោមចៀមកាត់ធំ ស្មាទម្លាក់ និងខ្លួនវែង សម្រាប់រចនាបែបទំនើប។",
+    "price": 189,
+    "sale_price": 149,
+    "category": "women",
+    "subcategory": "outerwear",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Camel",
+        "name_km": "អូដ្ឋ",
+        "hex": "#B79C7B"
+      },
+      {
+        "name_en": "Charcoal",
+        "name_km": "ធ្យូង",
+        "hex": "#3B3B38"
+      }
+    ],
+    "stock": 12,
+    "rating": 4.8,
+    "reviews": 33,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-11-24",
+    "material_en": "70% wool, 30% recycled polyester",
+    "material_km": "រោមចៀម 70% និងប៉ូលីអេស្ទ័រកែច្នៃ 30%"
+  },
+  {
+    "id": "mf-1006",
+    "name_en": "Ribbed Knit Top",
+    "name_km": "អាវរងាស្និទ្ធ",
+    "description_en": "Second-skin ribbed knit with a square neckline — layer it under tailoring or wear it alone.",
+    "description_km": "អាវរងាស្និទ្ធដូចស្បែក ករាងការ៉េ — ពាក់តែឯង ឬពាក់ជាមួយអាវក្រៅ។",
+    "price": 46,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "tops",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Cream",
+        "name_km": "ក្រែម",
+        "hex": "#F3EEE4"
+      },
+      {
+        "name_en": "Sage",
+        "name_km": "បៃតងស្រាល",
+        "hex": "#A3AE99"
+      }
+    ],
+    "stock": 35,
+    "rating": 4.5,
+    "reviews": 64,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-07-19",
+    "material_en": "Cotton-modal rib knit",
+    "material_km": "កប្បាសម៉ូដាល់"
+  },
+  {
+    "id": "mf-1007",
+    "name_en": "Wide-Leg Tailored Trousers",
+    "name_km": "ខោជើងធំកាត់ដេរ",
+    "description_en": "High-rise wide-leg trousers with a pressed crease, side pockets and a fluid drape.",
+    "description_km": "ខោចង្កេះខ្ពស់ ជើងធំ មានផ្នត់ស្រួច និងហោប៉ៅចំហៀង ធ្លាក់ស្រួល។",
+    "price": 88,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "bottoms",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Stone",
+        "name_km": "ថ្ម",
+        "hex": "#B9B3A7"
+      }
+    ],
+    "stock": 28,
+    "rating": 4.7,
+    "reviews": 58,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-08-21",
+    "material_en": "Wool-blend suiting",
+    "material_km": "ក្រណាត់រោមចៀមលាយ"
+  },
+  {
+    "id": "mf-1008",
+    "name_en": "Cropped Denim Jacket",
+    "name_km": "អាវក្រៅខោខូវប៊យខ្លី",
+    "description_en": "Rigid cotton denim cropped at the waist, with a boxy body and classic copper hardware.",
+    "description_km": "ក្រណាត់ខូវប៊យរឹង កាត់ខ្លីដល់ចង្កេះ រាងប្រអប់ និងប៊ូតុងស្ពាន់បែបបុរាណ។",
+    "price": 118,
+    "sale_price": 89,
+    "category": "women",
+    "subcategory": "outerwear",
+    "brand": "MODE DENIM",
+    "images": [
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Indigo",
+        "name_km": "ខៀវចាស់",
+        "hex": "#3D4A63"
+      },
+      {
+        "name_en": "Ecru",
+        "name_km": "ក្រែមស្លេក",
+        "hex": "#E4DCCC"
+      }
+    ],
+    "stock": 19,
+    "rating": 4.4,
+    "reviews": 27,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-06-11",
+    "material_en": "100% rigid cotton denim",
+    "material_km": "កប្បាសខូវប៊យ 100%"
+  },
+  {
+    "id": "mf-1009",
+    "name_en": "Cashmere Blend Cardigan",
+    "name_km": "អាវរងាកាស្មៀរ",
+    "description_en": "A relaxed V-neck cardigan knitted from a soft cashmere blend with mother-of-pearl buttons.",
+    "description_km": "អាវរងាកវី ធូរស្រាល ត្បាញពីកាស្មៀរទន់ៗ ជាមួយប៊ូតុងគុណភាព។",
+    "price": 165,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "outerwear",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Oat",
+        "name_km": "ស្រូវសាលី",
+        "hex": "#DDD3C1"
+      },
+      {
+        "name_en": "Espresso",
+        "name_km": "កាហ្វេ",
+        "hex": "#4A3A2E"
+      }
+    ],
+    "stock": 7,
+    "rating": 4.9,
+    "reviews": 21,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-18",
+    "material_en": "70% wool, 30% cashmere",
+    "material_km": "រោមចៀម 70% និងកាស្មៀរ 30%"
+  },
+  {
+    "id": "mf-1010",
+    "name_en": "Tiered Cotton Maxi Skirt",
+    "name_km": "សំពត់វែងកប្បាស",
+    "description_en": "A tiered maxi skirt in washed cotton with an elasticated waist — easy, airy and endlessly wearable.",
+    "description_km": "សំពត់វែងមានជាន់ ក្រណាត់កប្បាសទន់ ចង្កេះយឺត — ស្រាល និងពាក់បានគ្រប់ពេល។",
+    "price": 84,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "bottoms",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Sand",
+        "name_km": "ខ្សាច់",
+        "hex": "#DCCFB9"
+      }
+    ],
+    "stock": 31,
+    "rating": 4.3,
+    "reviews": 39,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-05-30",
+    "material_en": "100% washed cotton",
+    "material_km": "កប្បាស 100%"
+  },
+  {
+    "id": "mf-1011",
+    "name_en": "Satin Cami Top",
+    "name_km": "អាវសាទីនខ្សែស្តើង",
+    "description_en": "A bias-cut satin cami with delicate adjustable straps and a softly cowled neckline.",
+    "description_km": "អាវសាទីនកាត់អង្កត់ ខ្សែស្តើងកែបាន និងកធ្លាក់ទន់ភ្លន់។",
+    "price": 42,
+    "sale_price": 32,
+    "category": "women",
+    "subcategory": "tops",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Champagne",
+        "name_km": "ស្រាសំប៉ាញ",
+        "hex": "#E9D9BE"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 24,
+    "rating": 4.4,
+    "reviews": 47,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-04-22",
+    "material_en": "Recycled satin",
+    "material_km": "សាទីនកែច្នៃ"
+  },
+  {
+    "id": "mf-1012",
+    "name_en": "Double-Breasted Trench Coat",
+    "name_km": "អាវធំត្រេនឆ៍",
+    "description_en": "A modern trench in water-resistant cotton twill with a detachable belt and storm flap.",
+    "description_km": "អាវធំទំនើប ក្រណាត់កប្បាសគ្រោះទឹក ខ្សែក្រវាត់ដោះបាន និងជាយកអាវពីរជាន់។",
+    "price": 245,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "outerwear",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Sand",
+        "name_km": "ខ្សាច់",
+        "hex": "#DCCFB9"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 11,
+    "rating": 4.9,
+    "reviews": 16,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-30",
+    "material_en": "Water-resistant cotton twill",
+    "material_km": "កប្បាសគ្រោះទឹក"
+  },
+  {
+    "id": "mf-1013",
+    "name_en": "Knit Midi Skirt Set",
+    "name_km": "ឈុតសំពត់ត្បាញ",
+    "description_en": "A matching knit set — fitted top and midi skirt — in a fine gauge yarn for effortless coordination.",
+    "description_km": "ឈុតសំពត់ និងអាវត្បាញ ត្រូវគ្នា ក្រណាត់ស្តើងល្អិត ពាក់ស្រួល។",
+    "price": 135,
+    "sale_price": 99,
+    "category": "women",
+    "subcategory": "dresses",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Cream",
+        "name_km": "ក្រែម",
+        "hex": "#F3EEE4"
+      },
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      }
+    ],
+    "stock": 13,
+    "rating": 4.6,
+    "reviews": 22,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-09-02",
+    "material_en": "Viscose knit blend",
+    "material_km": "វីស្កូសលាយ"
+  },
+  {
+    "id": "mf-1014",
+    "name_en": "Relaxed Linen Shirt",
+    "name_km": "អាវអំបោះធូរស្រាល",
+    "description_en": "A breezy linen shirt with a soft collar and dropped shoulder, cut for warm-weather layering.",
+    "description_km": "អាវអំបោះធូរស្រាល កធ្នាប់ទន់ ស្មាទម្លាក់ សម្រាប់អាកាសធាតុក្តៅ។",
+    "price": 72,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "tops",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Sky",
+        "name_km": "មេឃ",
+        "hex": "#AFC3CC"
+      }
+    ],
+    "stock": 38,
+    "rating": 4.5,
+    "reviews": 71,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-06-28",
+    "material_en": "100% linen",
+    "material_km": "អំបោះ 100%"
+  },
+  {
+    "id": "mf-1015",
+    "name_en": "Pleated A-Line Dress",
+    "name_km": "រ៉ូបផ្នត់រាង A",
+    "description_en": "A sleeveless A-line dress with sunray pleats that catch the light as you move.",
+    "description_km": "រ៉ូបអត់ដៃ រាង A មានផ្នត់រាយ ឆ្លុះពន្លឺពេលធ្វើចលនា។",
+    "price": 112,
+    "sale_price": 84,
+    "category": "women",
+    "subcategory": "dresses",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Clay",
+        "name_km": "ដីឥដ្ឋ",
+        "hex": "#A9714F"
+      },
+      {
+        "name_en": "Midnight",
+        "name_km": "អធ្រាត្រ",
+        "hex": "#232A3A"
+      }
+    ],
+    "stock": 17,
+    "rating": 4.7,
+    "reviews": 30,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-07-07",
+    "material_en": "Recycled polyester pleat",
+    "material_km": "ប៉ូលីអេស្ទ័រកែច្នៃ"
+  },
+  {
+    "id": "mf-1016",
+    "name_en": "Belted Cotton Jumpsuit",
+    "name_km": "ឈុតខោអាវកប្បាស",
+    "description_en": "A relaxed utility jumpsuit in washed cotton with a removable belt and patch pockets.",
+    "description_km": "ឈុតខោអាវកប្បាសធូរស្រាល ខ្សែក្រវាត់ដោះបាន និងហោប៉ៅជាប់។",
+    "price": 128,
+    "sale_price": null,
+    "category": "women",
+    "subcategory": "dresses",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name_en": "Ecru",
+        "name_km": "ក្រែមស្លេក",
+        "hex": "#E4DCCC"
+      },
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      }
+    ],
+    "stock": 15,
+    "rating": 4.6,
+    "reviews": 25,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-12-01",
+    "material_en": "100% washed cotton",
+    "material_km": "កប្បាស 100%"
+  },
+  {
+    "id": "mf-2001",
+    "name_en": "Tailored Wool Suit Jacket",
+    "name_km": "អាវធំរោមចៀមកាត់ដេរ",
+    "description_en": "Half-canvassed wool suit jacket with natural shoulders, notch lapel and horn buttons.",
+    "description_km": "អាវធំរោមចៀមកាត់ដេរបែបបុរាណ ស្មាធម្មជាតិ កអាវធំ និងប៊ូតុងស្នែង។",
+    "price": 298,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "outerwear",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name_en": "Charcoal",
+        "name_km": "ធ្យូង",
+        "hex": "#3B3B38"
+      },
+      {
+        "name_en": "Navy",
+        "name_km": "ទឹកប៊ិក",
+        "hex": "#2B3446"
+      }
+    ],
+    "stock": 8,
+    "rating": 4.9,
+    "reviews": 44,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-03-12",
+    "material_en": "80% wool, 20% mohair",
+    "material_km": "រោមចៀម 80% និងម៉ូហែរ 20%"
+  },
+  {
+    "id": "mf-2002",
+    "name_en": "Heavyweight Cotton Tee",
+    "name_km": "អាវយឺតកប្បាសក្រាស់",
+    "description_en": "A structured heavyweight tee in compact cotton jersey with a ribbed crew neck.",
+    "description_km": "អាវយឺតកប្បាសក្រាស់ រូបរាងរឹង ករាងមូល និងក្រណាត់ត្បាញល្អិត។",
+    "price": 32,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "t-shirts",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Stone",
+        "name_km": "ថ្ម",
+        "hex": "#B9B3A7"
+      }
+    ],
+    "stock": 60,
+    "rating": 4.8,
+    "reviews": 128,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-02-04",
+    "material_en": "100% compact cotton",
+    "material_km": "កប្បាស 100%"
+  },
+  {
+    "id": "mf-2003",
+    "name_en": "Oxford Button-Down Shirt",
+    "name_km": "អាវអូចហ្វដ",
+    "description_en": "Classic Oxford shirt in mid-weight cotton with a button-down collar and single chest pocket.",
+    "description_km": "អាវអូចហ្វដបុរាណ កប្បាសមធ្យម កអាវមានប៊ូតុង និងហោប៉ៅមួយ។",
+    "price": 58,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "shirts",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Sky",
+        "name_km": "មេឃ",
+        "hex": "#AFC3CC"
+      }
+    ],
+    "stock": 44,
+    "rating": 4.7,
+    "reviews": 82,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-04-08",
+    "material_en": "100% cotton Oxford",
+    "material_km": "កប្បាសអូចហ្វដ 100%"
+  },
+  {
+    "id": "mf-2004",
+    "name_en": "Selvedge Denim Jacket",
+    "name_km": "អាវក្រៅខូវប៊យសែលវីច",
+    "description_en": "A trucker jacket in 13oz selvedge denim that softens with every wear.",
+    "description_km": "អាវក្រៅខូវប៊យ 13oz ក្រណាត់រឹង ដែលកាន់តែទន់ពេលពាក់យូរ។",
+    "price": 148,
+    "sale_price": 110,
+    "category": "men",
+    "subcategory": "outerwear",
+    "brand": "MODE DENIM",
+    "images": [
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Indigo",
+        "name_km": "ខៀវចាស់",
+        "hex": "#3D4A63"
+      },
+      {
+        "name_en": "Washed Black",
+        "name_km": "ខ្មៅលាង",
+        "hex": "#2E2E2C"
+      }
+    ],
+    "stock": 18,
+    "rating": 4.6,
+    "reviews": 37,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-11-12",
+    "material_en": "100% selvedge cotton denim",
+    "material_km": "កប្បាសសែលវីច 100%"
+  },
+  {
+    "id": "mf-2005",
+    "name_en": "Merino Crewneck Knit",
+    "name_km": "អាវរងារោមចៀមមេរីណូ",
+    "description_en": "Fine-gauge merino crewneck — warm, breathable and light enough for year-round wear.",
+    "description_km": "អាវរងារោមចៀមមេរីណូស្តើង កក់ក្តៅ និងស្រាល ពាក់បានពេញឆ្នាំ។",
+    "price": 96,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "t-shirts",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name_en": "Charcoal",
+        "name_km": "ធ្យូង",
+        "hex": "#3B3B38"
+      },
+      {
+        "name_en": "Oat",
+        "name_km": "ស្រូវសាលី",
+        "hex": "#DDD3C1"
+      }
+    ],
+    "stock": 26,
+    "rating": 4.8,
+    "reviews": 54,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-05-16",
+    "material_en": "100% extra-fine merino wool",
+    "material_km": "រោមចៀមមេរីណូ 100%"
+  },
+  {
+    "id": "mf-2006",
+    "name_en": "Relaxed Chino Trousers",
+    "name_km": "ខោឈីណូធូរស្រាល",
+    "description_en": "Straight-leg chinos in peached cotton twill with a clean front and versatile rise.",
+    "description_km": "ខោឈីណូជើងត្រង់ កប្បាសទន់ ផ្នែកខាងមុខស្អាត និងចង្កេះសមរម្យ។",
+    "price": 74,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "bottoms",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Sand",
+        "name_km": "ខ្សាច់",
+        "hex": "#DCCFB9"
+      },
+      {
+        "name_en": "Navy",
+        "name_km": "ទឹកប៊ិក",
+        "hex": "#2B3446"
+      },
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      }
+    ],
+    "stock": 33,
+    "rating": 4.6,
+    "reviews": 68,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-03-25",
+    "material_en": "98% cotton, 2% elastane",
+    "material_km": "កប្បាស 98% និងអេឡាស្តេន 2%"
+  },
+  {
+    "id": "mf-2007",
+    "name_en": "Technical Field Jacket",
+    "name_km": "អាវក្រៅបច្ចេកទេស",
+    "description_en": "A lightweight field jacket in water-repellent technical fabric with four utility pockets.",
+    "description_km": "អាវក្រៅស្រាល ក្រណាត់បច្ចេកទេសការពារទឹក និងហោប៉ៅប្រើប្រាស់បានបួន។",
+    "price": 178,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "outerwear",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1544022613-e87ca75a784a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 14,
+    "rating": 4.7,
+    "reviews": 19,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-20",
+    "material_en": "Recycled nylon shell",
+    "material_km": "ណាយឡុងកែច្នៃ"
+  },
+  {
+    "id": "mf-2008",
+    "name_en": "Boxy Overshirt",
+    "name_km": "អាវក្រៅរាងប្រអប់",
+    "description_en": "A shirt-jacket hybrid in brushed cotton twill — layer it open over a tee.",
+    "description_km": "អាវក្រៅកាត់បែបអាវយឺត ក្រណាត់កប្បាសសំរូប ពាក់បើកលើអាវយឺតបាន។",
+    "price": 88,
+    "sale_price": 66,
+    "category": "men",
+    "subcategory": "shirts",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Espresso",
+        "name_km": "កាហ្វេ",
+        "hex": "#4A3A2E"
+      },
+      {
+        "name_en": "Ecru",
+        "name_km": "ក្រែមស្លេក",
+        "hex": "#E4DCCC"
+      }
+    ],
+    "stock": 21,
+    "rating": 4.5,
+    "reviews": 31,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-08-15",
+    "material_en": "Brushed cotton twill",
+    "material_km": "កប្បាសសំរូប"
+  },
+  {
+    "id": "mf-2009",
+    "name_en": "Pleated Wool Trousers",
+    "name_km": "ខោរោមចៀមមានផ្នត់",
+    "description_en": "Single-pleat trousers in tropical wool with a tapered leg and adjustable waist tabs.",
+    "description_km": "ខោរោមចៀមស្តើង មានផ្នត់មួយ ជើងតូច និងខ្សែកែចង្កេះ។",
+    "price": 124,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "bottoms",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Charcoal",
+        "name_km": "ធ្យូង",
+        "hex": "#3B3B38"
+      },
+      {
+        "name_en": "Stone",
+        "name_km": "ថ្ម",
+        "hex": "#B9B3A7"
+      }
+    ],
+    "stock": 16,
+    "rating": 4.7,
+    "reviews": 23,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-22",
+    "material_en": "100% tropical wool",
+    "material_km": "រោមចៀម 100%"
+  },
+  {
+    "id": "mf-2010",
+    "name_en": "Ribbed Polo Shirt",
+    "name_km": "អាវប៉ូឡូស្និទ្ធ",
+    "description_en": "A knitted polo in breathable cotton rib with a three-button placket and soft collar.",
+    "description_km": "អាវប៉ូឡូត្បាញ កប្បាសស្និទ្ធ ដកដង្ហើមបានល្អ កធ្នាប់ទន់ និងប៊ូតុងបី។",
+    "price": 64,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "shirts",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1592878940526-0214b0f374f6?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name_en": "Cream",
+        "name_km": "ក្រែម",
+        "hex": "#F3EEE4"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 29,
+    "rating": 4.4,
+    "reviews": 41,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-06-05",
+    "material_en": "100% cotton rib",
+    "material_km": "កប្បាសស្និទ្ធ 100%"
+  },
+  {
+    "id": "mf-2011",
+    "name_en": "Leather Bomber Jacket",
+    "name_km": "អាវក្រៅស្បែកបុមប៊ើរ",
+    "description_en": "A clean bomber in supple lambskin with ribbed trims and a two-way zip.",
+    "description_km": "អាវក្រៅស្បែកចៀមទន់ ជាយស្និទ្ធ និងខ្សែរ៉ូបពីរទិស។",
+    "price": 320,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "outerwear",
+    "brand": "ATELIER MODE",
+    "images": [
+      "https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Espresso",
+        "name_km": "កាហ្វេ",
+        "hex": "#4A3A2E"
+      }
+    ],
+    "stock": 6,
+    "rating": 4.9,
+    "reviews": 17,
+    "is_new": true,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-12-02",
+    "material_en": "100% lambskin leather",
+    "material_km": "ស្បែកចៀម 100%"
+  },
+  {
+    "id": "mf-2012",
+    "name_en": "Linen Camp Collar Shirt",
+    "name_km": "អាវអំបោះកចំហ",
+    "description_en": "A relaxed camp-collar shirt in textured linen, made for humid evenings.",
+    "description_km": "អាវអំបោះកចំហ ធូរស្រាល សម្រាប់ពេលល្ងាចក្តៅសើម។",
+    "price": 68,
+    "sale_price": 52,
+    "category": "men",
+    "subcategory": "shirts",
+    "brand": "MODE STUDIO",
+    "images": [
+      "https://images.unsplash.com/photo-1618354691551-44de113f0164?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Sand",
+        "name_km": "ខ្សាច់",
+        "hex": "#DCCFB9"
+      },
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      }
+    ],
+    "stock": 27,
+    "rating": 4.5,
+    "reviews": 35,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-07-24",
+    "material_en": "100% washed linen",
+    "material_km": "អំបោះ 100%"
+  },
+  {
+    "id": "mf-2013",
+    "name_en": "Classic Chino Shorts",
+    "name_km": "ខោខ្លីឈីណូ",
+    "description_en": "Everyday chino shorts with a mid-thigh length and clean twill finish.",
+    "description_km": "ខោខ្លីឈីណូប្រចាំថ្ងៃ ប្រវែងដល់ពាក់កណ្តាលភ្លៅ ក្រណាត់ស្អាត។",
+    "price": 54,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "bottoms",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1610652492500-ded49ceeb378?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name_en": "Stone",
+        "name_km": "ថ្ម",
+        "hex": "#B9B3A7"
+      },
+      {
+        "name_en": "Navy",
+        "name_km": "ទឹកប៊ិក",
+        "hex": "#2B3446"
+      }
+    ],
+    "stock": 36,
+    "rating": 4.3,
+    "reviews": 46,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-05-02",
+    "material_en": "Cotton twill",
+    "material_km": "កប្បាស"
+  },
+  {
+    "id": "mf-2014",
+    "name_en": "Zip-Through Hoodie",
+    "name_km": "អាវរងាមានខ្សែរ៉ូប",
+    "description_en": "A loopback cotton hoodie with a full zip, kangaroo pockets and a double-layer hood.",
+    "description_km": "អាវរងាកប្បាសក្រាស់ ខ្សែរ៉ូបពេញ ហោប៉ៅពោះ និងកអាវពីរជាន់។",
+    "price": 78,
+    "sale_price": null,
+    "category": "men",
+    "subcategory": "outerwear",
+    "brand": "MODE ESSENTIALS",
+    "images": [
+      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "colors": [
+      {
+        "name_en": "Grey",
+        "name_km": "ប្រផេះ",
+        "hex": "#8A8A86"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 32,
+    "rating": 4.6,
+    "reviews": 59,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-08",
+    "material_en": "100% loopback cotton",
+    "material_km": "កប្បាស 100%"
+  },
+  {
+    "id": "mf-3001",
+    "name_en": "Minimal Leather Sneakers",
+    "name_km": "ស្បែកជើងស្បែកសាមញ្ញ",
+    "description_en": "Clean low-top sneakers in full-grain leather with a cushioned insole and rubber cup sole.",
+    "description_km": "ស្បែកជើងស្បែកពេញគ្រាប់ សាមញ្ញស្អាត ប្រអប់ជើងទន់ និងស្រទាប់កៅស៊ូ។",
+    "price": 112,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "brand": "MODE FOOTWEAR",
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 25,
+    "rating": 4.8,
+    "reviews": 92,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-01-20",
+    "material_en": "Full-grain leather upper",
+    "material_km": "ស្បែកពេញគ្រាប់"
+  },
+  {
+    "id": "mf-3002",
+    "name_en": "Retro Runner Trainers",
+    "name_km": "ស្បែកជើងរត់បែបបុរាណ",
+    "description_en": "Retro runner silhouette in suede and mesh with a lightweight EVA midsole.",
+    "description_km": "ស្បែកជើងរត់បែបបុរាណ ស៊ុយដេ និងសំណាញ់ ស្រទាប់កណ្តាល EVA ស្រាល។",
+    "price": 128,
+    "sale_price": 96,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "brand": "MODE FOOTWEAR",
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "colors": [
+      {
+        "name_en": "Burgundy",
+        "name_km": "ក្រហមជាប់",
+        "hex": "#6E2B33"
+      },
+      {
+        "name_en": "Grey",
+        "name_km": "ប្រផេះ",
+        "hex": "#8A8A86"
+      }
+    ],
+    "stock": 20,
+    "rating": 4.6,
+    "reviews": 63,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-11-15",
+    "material_en": "Suede and recycled mesh",
+    "material_km": "ស៊ុយដេ និងសំណាញ់កែច្នៃ"
+  },
+  {
+    "id": "mf-3003",
+    "name_en": "Leather Chelsea Boots",
+    "name_km": "ស្បែកជើងកខ្ពស់ឆេលស៊ី",
+    "description_en": "Hand-finished Chelsea boots in polished leather with elastic side panels.",
+    "description_km": "ស្បែកជើងកខ្ពស់ឆេលស៊ី ស្បែករលោង និងចំហៀងយឺត។",
+    "price": 165,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "brand": "MODE FOOTWEAR",
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "colors": [
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Tan",
+        "name_km": "ត្នោតស្រាល",
+        "hex": "#C09B72"
+      }
+    ],
+    "stock": 12,
+    "rating": 4.7,
+    "reviews": 28,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-09-30",
+    "material_en": "Polished calf leather",
+    "material_km": "ស្បែកគោរលោង"
+  },
+  {
+    "id": "mf-3004",
+    "name_en": "Structured Leather Tote",
+    "name_km": "កាបូបស្បែករឹង",
+    "description_en": "An everyday tote in structured leather with a suede lining and laptop sleeve.",
+    "description_km": "កាបូបស្បែករឹងសម្រាប់ប្រចាំថ្ងៃ ស្រទាប់ស៊ុយដេ និងហោប៉ៅសម្រាប់កុំព្យូទ័រ។",
+    "price": 145,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "bags",
+    "brand": "MODE OBJECTS",
+    "images": [
+      "https://images.unsplash.com/photo-1509941943102-10c232535736?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name_en": "Espresso",
+        "name_km": "កាហ្វេ",
+        "hex": "#4A3A2E"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 17,
+    "rating": 4.8,
+    "reviews": 57,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-02-18",
+    "material_en": "Structured calf leather",
+    "material_km": "ស្បែកគោរឹង"
+  },
+  {
+    "id": "mf-3005",
+    "name_en": "Canvas Daypack",
+    "name_km": "កាបូបស្ពាយក្រណាត់",
+    "description_en": "A compact canvas daypack with leather trims, padded straps and a padded laptop pocket.",
+    "description_km": "កាបូបស្ពាយក្រណាត់តូច តុបតែងស្បែក ខ្សែស្មាទន់ និងហោប៉ៅកុំព្យូទ័រ។",
+    "price": 89,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "bags",
+    "brand": "MODE OBJECTS",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 23,
+    "rating": 4.5,
+    "reviews": 34,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-10",
+    "material_en": "Waxed cotton canvas",
+    "material_km": "កប្បាសក្រមួន"
+  },
+  {
+    "id": "mf-3006",
+    "name_en": "Minimal Steel Watch",
+    "name_km": "នាឡិកាដែកសាមញ្ញ",
+    "description_en": "A slim stainless steel watch with a brushed case, sapphire crystal and mesh strap.",
+    "description_km": "នាឡិកាដែកអ៊ីណុកស្តើង គែមរលោង កញ្ចក់សាហ្វៀ និងខ្សែសំណាញ់។",
+    "price": 210,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "watches",
+    "brand": "MODE OBJECTS",
+    "images": [
+      "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name_en": "Silver",
+        "name_km": "ប្រាក់",
+        "hex": "#C9C9C4"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 10,
+    "rating": 4.9,
+    "reviews": 48,
+    "is_new": false,
+    "is_best_seller": true,
+    "is_sale": false,
+    "created_at": "2026-01-08",
+    "material_en": "316L stainless steel",
+    "material_km": "ដែកអ៊ីណុក 316L"
+  },
+  {
+    "id": "mf-3007",
+    "name_en": "Acetate Sunglasses",
+    "name_km": "វ៉ែនតា អាសេតាត",
+    "description_en": "Square acetate frames with UV400 lenses and a slim metal temple detail.",
+    "description_km": "ស៊ុមអាសេតាតរាងការ៉េ កញ្ចក់ការពារ UV400 និងខ្សែដែកស្តើង។",
+    "price": 78,
+    "sale_price": 58,
+    "category": "accessories",
+    "subcategory": "eyewear",
+    "brand": "MODE OBJECTS",
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name_en": "Tortoise",
+        "name_km": "ត្នោតខ្លាញ់",
+        "hex": "#8B5E34"
+      },
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      }
+    ],
+    "stock": 30,
+    "rating": 4.4,
+    "reviews": 29,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-06-19",
+    "material_en": "Bio-acetate frame, UV400 lenses",
+    "material_km": "ស៊ុមបៃអូអាសេតាត កញ្ចក់ UV400"
+  },
+  {
+    "id": "mf-3008",
+    "name_en": "Court Leather Sneakers",
+    "name_km": "ស្បែកជើងស្បែកកីឡា",
+    "description_en": "Low-profile court sneakers in soft leather with a vintage gum sole.",
+    "description_km": "ស្បែកជើងកីឡាទាប ស្បែកទន់ និងស្រទាប់កៅស៊ូបែបវីនតេជ។",
+    "price": 118,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "brand": "MODE FOOTWEAR",
+    "images": [
+      "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "colors": [
+      {
+        "name_en": "White",
+        "name_km": "ស",
+        "hex": "#FAFAF7"
+      },
+      {
+        "name_en": "Sand",
+        "name_km": "ខ្សាច់",
+        "hex": "#DCCFB9"
+      }
+    ],
+    "stock": 22,
+    "rating": 4.7,
+    "reviews": 40,
+    "is_new": true,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-11-05",
+    "material_en": "Soft calf leather",
+    "material_km": "ស្បែកគោទន់"
+  },
+  {
+    "id": "mf-3009",
+    "name_en": "Suede Loafers",
+    "name_km": "ស្បែកជើងស៊ុយដេ",
+    "description_en": "Unlined suede loafers with a hand-stitched apron and flexible leather sole.",
+    "description_km": "ស្បែកជើងស៊ុយដេគ្មានស្រទាប់ ដេរដៃ និងស្រទាប់ក្រោមស្បែកបត់បែន។",
+    "price": 139,
+    "sale_price": null,
+    "category": "accessories",
+    "subcategory": "shoes",
+    "brand": "MODE FOOTWEAR",
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1611085583191-a3b181a88401?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "colors": [
+      {
+        "name_en": "Tan",
+        "name_km": "ត្នោតស្រាល",
+        "hex": "#C09B72"
+      },
+      {
+        "name_en": "Espresso",
+        "name_km": "កាហ្វេ",
+        "hex": "#4A3A2E"
+      }
+    ],
+    "stock": 14,
+    "rating": 4.5,
+    "reviews": 21,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": false,
+    "created_at": "2026-08-09",
+    "material_en": "Italian suede",
+    "material_km": "ស៊ុយដេអ៊ីតាលី"
+  },
+  {
+    "id": "mf-3010",
+    "name_en": "Weekend Travel Bag",
+    "name_km": "កាបូបធ្វើដំណើរ",
+    "description_en": "A soft duffle in coated canvas with leather handles and a detachable shoulder strap.",
+    "description_km": "កាបូបធ្វើដំណើរក្រណាត់ស្រោប ដៃស្បែក និងខ្សែស្មាដោះបាន។",
+    "price": 189,
+    "sale_price": 149,
+    "category": "accessories",
+    "subcategory": "bags",
+    "brand": "MODE OBJECTS",
+    "images": [
+      "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "sizes": [
+      "One Size"
+    ],
+    "colors": [
+      {
+        "name_en": "Black",
+        "name_km": "ខ្មៅ",
+        "hex": "#1C1C1A"
+      },
+      {
+        "name_en": "Olive",
+        "name_km": "អូលីវ",
+        "hex": "#6C6B4F"
+      }
+    ],
+    "stock": 8,
+    "rating": 4.6,
+    "reviews": 26,
+    "is_new": false,
+    "is_best_seller": false,
+    "is_sale": true,
+    "created_at": "2026-10-03",
+    "material_en": "Coated canvas, leather trim",
+    "material_km": "ក្រណាត់ស្រោប និងស្បែក"
+  }
+]

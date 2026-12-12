@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------------------------------------------------------------
+   MODE FASHION — global base styles
+--------------------------------------------------------------- */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-cream text-ink font-sans antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display font-normal;
+  }
+
+  ::selection {
+    @apply bg-ink text-cream;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ink ring-offset-2 ring-offset-cream;
+  }
+
+  /* Khmer typography needs a slightly larger line-height */
+  html[lang='km'] body {
+    @apply font-khmer;
+    line-height: 1.75;
+  }
+
+  input,
+  select,
+  textarea,
+  button {
+    font-family: inherit;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-8xl px-4 sm:px-6 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply text-[10px] font-medium uppercase tracking-widest2 text-ink-muted sm:text-[11px];
+  }
+
+  /* ---------------- buttons ---------------- */
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-none border border-transparent px-6 py-3 text-[11px] font-semibold uppercase tracking-widest2 transition-all duration-300 ease-smooth disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .btn-dark {
+    @apply btn bg-ink text-cream hover:bg-ink-soft hover:shadow-soft active:scale-[0.99];
+  }
+
+  .btn-light {
+    @apply btn border-ink/15 bg-white text-ink hover:border-ink hover:bg-ink hover:text-cream;
+  }
+
+  .btn-outline {
+    @apply btn border-ink/30 text-ink hover:border-ink hover:bg-ink hover:text-cream;
+  }
+
+  .btn-cream {
+    @apply btn bg-cream text-ink hover:bg-white;
+  }
+
+  .icon-btn {
+    @apply relative inline-flex h-10 w-10 items-center justify-center text-ink transition-colors duration-200 hover:text-bronze;
+  }
+
+  /* ---------------- forms ---------------- */
+  .label {
+    @apply mb-2 block text-[11px] font-semibold uppercase tracking-widest2 text-ink-soft;
+  }
+
+  .input {
+    @apply w-full border border-ink/15 bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-muted/60 transition-colors duration-200 focus:border-ink focus:outline-none focus:ring-0;
+  }
+
+  .input-error {
+    @apply border-sale focus:border-sale;
+  }
+
+  .field-error {
+    @apply mt-1.5 text-[11px] font-medium tracking-wide text-sale;
+  }
+
+  /* ---------------- misc ---------------- */
+  .badge {
+    @apply inline-flex items-center px-2.5 py-1 text-[10px] font-semibold uppercase tracking-[0.16em];
+  }
+
+  .link-underline {
+    @apply relative inline-block after:absolute after:-bottom-0.5 after:left-0 after:h-px after:w-0 after:bg-current after:transition-all after:duration-300 hover:after:w-full;
+  }
+
+}
+
+@layer utilities {
+  .aspect-fashion {
+    aspect-ratio: 3 / 4;
+  }
+
+  /* Reveal-on-scroll helper (see useReveal / Reveal.jsx) */
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+      opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Slim scrollbar for the whole app */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #efe9e0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9c2b7;
+  border: 3px solid #efe9e0;
+}

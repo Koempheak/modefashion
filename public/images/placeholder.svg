@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="MODE FASHION">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFE9E0" />
+      <stop offset="100%" stop-color="#D8CEBE" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg)" />
+  <g fill="none" stroke="#B9B3A7" stroke-width="2">
+    <circle cx="300" cy="300" r="96" />
+    <path d="M204 300h192" />
+  </g>
+  <text x="300" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="34" letter-spacing="14" fill="#6B6862">MODE</text>
+  <text x="300" y="510" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="7" fill="#8A8579">FASHION</text>
+  <text x="300" y="560" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="3" fill="#A19B8E">IMAGE UNAVAILABLE</text>
+</svg>

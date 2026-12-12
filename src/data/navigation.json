@@ -1,0 +1,174 @@
+{
+  "announcements": [
+    {
+      "id": "ann-1",
+      "text_en": "Complimentary delivery on orders over $99 — Phnom Penh same-day dispatch.",
+      "text_km": "ដឹកជញ្ជូនឥតគិតថ្លៃ សម្រាប់ការបញ្ជាទិញលើសពី $99 — ភ្នំពេញ ផ្ញើភ្លាមៗ។"
+    },
+    {
+      "id": "ann-2",
+      "text_en": "New season arrivals — up to 30% off selected styles.",
+      "text_km": "ទំនិញរដូវថ្មី — បញ្ចុះតម្លៃដល់ 30% លើម៉ូដជ្រើសរើស។"
+    },
+    {
+      "id": "ann-3",
+      "text_en": "Demo store — orders are stored locally in your browser only.",
+      "text_km": "ហាងសាកល្បង — ការបញ្ជាទិញត្រូវបានរក្សាទុកក្នុងកម្មវិធីរុករករបស់អ្នកតែប៉ុណ្ណោះ។"
+    }
+  ],
+  "account": [
+    { "id": "acc-orders", "label_en": "My Orders", "label_km": "ការបញ្ជាទិញរបស់ខ្ញុំ", "to": "/my-orders" },
+    { "id": "acc-wishlist", "label_en": "Wishlist", "label_km": "បញ្ជីចង់បាន", "to": "/wishlist" },
+    { "id": "acc-cart", "label_en": "Shopping Bag", "label_km": "កាបូបទិញទំនិញ", "to": "/cart" },
+    { "id": "acc-admin", "label_en": "Demo Admin", "label_km": "អ្នកគ្រប់គ្រង (សាកល្បង)", "to": "/admin" }
+  ],
+  "social": [
+    { "id": "so-fb", "label_en": "Facebook", "label_km": "Facebook", "href": "https://www.facebook.com", "icon": "facebook" },
+    { "id": "so-ig", "label_en": "Instagram", "label_km": "Instagram", "href": "https://www.instagram.com", "icon": "instagram" },
+    { "id": "so-tt", "label_en": "TikTok", "label_km": "TikTok", "href": "https://www.tiktok.com", "icon": "tiktok" },
+    { "id": "so-tg", "label_en": "Telegram", "label_km": "Telegram", "href": "https://telegram.org", "icon": "telegram" }
+  ],
+  "footer": [
+    {
+      "id": "f-shop",
+      "title_en": "Shop",
+      "title_km": "ទិញទំនិញ",
+      "links": [
+        { "label_en": "New Arrivals", "label_km": "មកថ្មី", "to": "/shop?sort=newest" },
+        { "label_en": "Women", "label_km": "ស្ត្រី", "to": "/women" },
+        { "label_en": "Men", "label_km": "បុរស", "to": "/men" },
+        { "label_en": "Shoes & Accessories", "label_km": "ស្បែកជើង និងគ្រឿងតុបតែង", "to": "/accessories" },
+        { "label_en": "Sale", "label_km": "បញ្ចុះតម្លៃ", "to": "/shop?tag=sale" }
+      ]
+    },
+    {
+      "id": "f-help",
+      "title_en": "Client Care",
+      "title_km": "សេវាអតិថិជន",
+      "links": [
+        { "label_en": "Contact Us", "label_km": "ទំនាក់ទំនងយើង", "to": "/contact" },
+        { "label_en": "My Orders", "label_km": "ការបញ្ជាទិញរបស់ខ្ញុំ", "to": "/my-orders" },
+        { "label_en": "Wishlist", "label_km": "បញ្ជីចង់បាន", "to": "/wishlist" },
+        { "label_en": "Shopping Bag", "label_km": "កាបូបទិញទំនិញ", "to": "/cart" },
+        { "label_en": "Checkout", "label_km": "បង់ប្រាក់", "to": "/checkout" }
+      ]
+    },
+    {
+      "id": "f-house",
+      "title_en": "The House",
+      "title_km": "អំពីហាង",
+      "links": [
+        { "label_en": "About MODE", "label_km": "អំពី MODE", "to": "/about" },
+        { "label_en": "Demo Admin", "label_km": "អ្នកគ្រប់គ្រង (សាកល្បង)", "to": "/admin" },
+        { "label_en": "Sustainability", "label_km": "និរន្តរភាព", "to": "/about#sustainability" },
+        { "label_en": "Store Locator", "label_km": "ទីតាំងហាង", "to": "/contact#stores" }
+      ]
+    }
+  ],
+  "main": [
+    { "id": "nav-home", "label_en": "Home", "label_km": "ទំព័រដើម", "to": "/" },
+    { "id": "nav-new", "label_en": "New In", "label_km": "មកថ្មី", "to": "/shop?sort=newest" },
+    {
+      "id": "nav-women",
+      "label_en": "Women",
+      "label_km": "ស្ត្រី",
+      "to": "/women",
+      "mega": {
+        "image": "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80",
+        "caption_en": "The New Season",
+        "caption_km": "រដូវកាលថ្មី",
+        "groups": [
+          {
+            "title_en": "Clothing",
+            "title_km": "សម្លៀកបំពាក់",
+            "links": [
+              { "label_en": "Dresses", "label_km": "រ៉ូប", "to": "/women?sub=dresses" },
+              { "label_en": "Tops", "label_km": "អាវ", "to": "/women?sub=tops" },
+              { "label_en": "Outerwear", "label_km": "អាវធំ", "to": "/women?sub=outerwear" },
+              { "label_en": "Bottoms", "label_km": "ខោ និងសំពត់", "to": "/women?sub=bottoms" }
+            ]
+          },
+          {
+            "title_en": "Edits",
+            "title_km": "ការជ្រើសរើស",
+            "links": [
+              { "label_en": "New Arrivals", "label_km": "មកថ្មី", "to": "/shop?tag=new" },
+              { "label_en": "Best Sellers", "label_km": "លក់ដាច់បំផុត", "to": "/shop?tag=best" },
+              { "label_en": "Sale", "label_km": "បញ្ចុះតម្លៃ", "to": "/shop?tag=sale" },
+              { "label_en": "All Women", "label_km": "ស្ត្រីទាំងអស់", "to": "/women" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nav-men",
+      "label_en": "Men",
+      "label_km": "បុរស",
+      "to": "/men",
+      "mega": {
+        "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80",
+        "caption_en": "Modern Tailoring",
+        "caption_km": "កាត់ដេរទំនើប",
+        "groups": [
+          {
+            "title_en": "Clothing",
+            "title_km": "សម្លៀកបំពាក់",
+            "links": [
+              { "label_en": "Shirts", "label_km": "អាវយឺត", "to": "/men?sub=shirts" },
+              { "label_en": "T-Shirts & Knits", "label_km": "អាវយឺត និងអាវរងា", "to": "/men?sub=t-shirts" },
+              { "label_en": "Outerwear", "label_km": "អាវធំ", "to": "/men?sub=outerwear" },
+              { "label_en": "Trousers", "label_km": "ខោ", "to": "/men?sub=bottoms" }
+            ]
+          },
+          {
+            "title_en": "Edits",
+            "title_km": "ការជ្រើសរើស",
+            "links": [
+              { "label_en": "New Arrivals", "label_km": "មកថ្មី", "to": "/shop?tag=new" },
+              { "label_en": "Best Sellers", "label_km": "លក់ដាច់បំផុត", "to": "/shop?tag=best" },
+              { "label_en": "Sale", "label_km": "បញ្ចុះតម្លៃ", "to": "/shop?tag=sale" },
+              { "label_en": "All Men", "label_km": "បុរសទាំងអស់", "to": "/men" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "nav-acc",
+      "label_en": "Shoes & Accessories",
+      "label_km": "ស្បែកជើង និងគ្រឿងតុបតែង",
+      "to": "/accessories",
+      "mega": {
+        "image": "https://images.unsplash.com/photo-1509941943102-10c232535736?auto=format&fit=crop&w=900&q=80",
+        "caption_en": "Finishing Touches",
+        "caption_km": "បំពេញរូបរាង",
+        "groups": [
+          {
+            "title_en": "Accessories",
+            "title_km": "គ្រឿងតុបតែង",
+            "links": [
+              { "label_en": "Shoes", "label_km": "ស្បែកជើង", "to": "/accessories?sub=shoes" },
+              { "label_en": "Bags", "label_km": "កាបូប", "to": "/accessories?sub=bags" },
+              { "label_en": "Watches", "label_km": "នាឡិកា", "to": "/accessories?sub=watches" },
+              { "label_en": "Eyewear", "label_km": "វ៉ែនតា", "to": "/accessories?sub=eyewear" }
+            ]
+          },
+          {
+            "title_en": "Edits",
+            "title_km": "ការជ្រើសរើស",
+            "links": [
+              { "label_en": "New Arrivals", "label_km": "មកថ្មី", "to": "/shop?tag=new" },
+              { "label_en": "Best Sellers", "label_km": "លក់ដាច់បំផុត", "to": "/shop?tag=best" },
+              { "label_en": "Sale", "label_km": "បញ្ចុះតម្លៃ", "to": "/shop?tag=sale" },
+              { "label_en": "All Accessories", "label_km": "ទាំងអស់", "to": "/accessories" }
+            ]
+          }
+        ]
+      }
+    },
+    { "id": "nav-sale", "label_en": "Sale", "label_km": "បញ្ចុះតម្លៃ", "to": "/shop?tag=sale", "highlight": true },
+    { "id": "nav-about", "label_en": "About", "label_km": "អំពីយើង", "to": "/about" },
+    { "id": "nav-contact", "label_en": "Contact", "label_km": "ទំនាក់ទំនង", "to": "/contact" }
+  ]
+}

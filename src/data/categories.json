@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cat-women",
+    "slug": "women",
+    "name_en": "Women",
+    "name_km": "ស្ត្រី",
+    "tagline_en": "Fluid tailoring, quiet luxury and everyday essentials.",
+    "tagline_km": "សម្លៀកបំពាក់ស្ត្រីទំនើប សម្រាប់ជីវិតប្រចាំថ្ងៃ។",
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1100&q=80",
+    "featured": true,
+    "children": [
+      { "slug": "dresses", "name_en": "Dresses", "name_km": "រ៉ូប" },
+      { "slug": "tops", "name_en": "Tops", "name_km": "អាវ" },
+      { "slug": "outerwear", "name_en": "Outerwear", "name_km": "អាវធំ" },
+      { "slug": "bottoms", "name_en": "Bottoms", "name_km": "ខោ និងសំពត់" }
+    ]
+  },
+  {
+    "id": "cat-men",
+    "slug": "men",
+    "name_en": "Men",
+    "name_km": "បុរស",
+    "tagline_en": "Considered basics, refined shirting and modern tailoring.",
+    "tagline_km": "សម្លៀកបំពាក់បុរស ស្អាត សាមញ្ញ និងទំនើប។",
+    "image": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=80",
+    "featured": true,
+    "children": [
+      { "slug": "shirts", "name_en": "Shirts", "name_km": "អាវយឺត" },
+      { "slug": "t-shirts", "name_en": "T-Shirts & Knits", "name_km": "អាវយឺត និងអាវរងា" },
+      { "slug": "outerwear", "name_en": "Outerwear", "name_km": "អាវធំ" },
+      { "slug": "bottoms", "name_en": "Trousers", "name_km": "ខោ" }
+    ]
+  },
+  {
+    "id": "cat-accessories",
+    "slug": "accessories",
+    "name_en": "Shoes & Accessories",
+    "name_km": "ស្បែកជើង និងគ្រឿងតុបតែង",
+    "tagline_en": "Finishing touches — footwear, bags, watches and eyewear.",
+    "tagline_km": "ស្បែកជើង កាបូប នាឡិកា និងវ៉ែនតា។",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1100&q=80",
+    "featured": true,
+    "children": [
+      { "slug": "shoes", "name_en": "Shoes", "name_km": "ស្បែកជើង" },
+      { "slug": "bags", "name_en": "Bags", "name_km": "កាបូប" },
+      { "slug": "watches", "name_en": "Watches", "name_km": "នាឡិកា" },
+      { "slug": "eyewear", "name_en": "Eyewear", "name_km": "វ៉ែនតា" }
+    ]
+  }
+]
